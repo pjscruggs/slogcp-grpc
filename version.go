@@ -15,4 +15,4 @@
 package slogcpgrpc
 
 // Version is the module version.
-const Version = "v1.0.6"
+const Version = "v1.0.7"
