@@ -3,7 +3,7 @@ module github.com/pjscruggs/slogcp-grpc/.examples/grpc
 go 1.27.5
 
 require (
-	cloud.google.com/go/logging v1.21.1
+	cloud.google.com/go/logging v1.22.0
 	github.com/pjscruggs/slogcp-grpc v0.0.0-unpublished
 	github.com/pjscruggs/slogcp/v2 v2.0.5
 )
@@ -12,10 +12,10 @@ replace github.com/pjscruggs/slogcp-grpc => ../..
 
 require (
 	cloud.google.com/go v0.123.0 // indirect
-	cloud.google.com/go/auth v0.24.7 // indirect
+	cloud.google.com/go/auth v0.24.8 // indirect
 	cloud.google.com/go/auth/oauth2adapt v0.3.1 // indirect
 	cloud.google.com/go/compute/metadata v0.10.0 // indirect
-	cloud.google.com/go/longrunning v1.5.0 // indirect
+	cloud.google.com/go/longrunning v1.6.0 // indirect
 	github.com/GoogleCloudPlatform/opentelemetry-operations-go/propagator v0.63.0 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
 	github.com/felixge/httpsnoop v1.1.0 // indirect
