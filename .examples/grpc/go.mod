@@ -5,7 +5,7 @@ go 1.27.5
 require (
 	cloud.google.com/go/logging v1.22.0
 	github.com/pjscruggs/slogcp-grpc v0.0.0-unpublished
-	github.com/pjscruggs/slogcp/v2 v2.0.5
+	github.com/pjscruggs/slogcp/v2 v2.0.6
 )
 
 replace github.com/pjscruggs/slogcp-grpc => ../..
