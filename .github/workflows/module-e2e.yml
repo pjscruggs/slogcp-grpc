@@ -27,7 +27,7 @@ permissions:
 
 jobs:
   candidate:
-    uses: pjscruggs/slogcp/.github/workflows/module-candidate-e2e.yml@7a063a2f04e4d2bb54c17621dd525613fcc634dc # main
+    uses: pjscruggs/slogcp/.github/workflows/module-candidate-e2e.yml@d400b70fef29c7336aafb7cfec77fb2ec67e73d5 # main
     permissions:
       contents: read
       checks: read
